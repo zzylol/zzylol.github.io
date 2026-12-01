@@ -1,0 +1,13 @@
+{% comment %}
+  Decorative "repo train" that chugs up the right-hand gutter.
+  Cars link to the pinned repos listed in _data/pinned_repos.yml.
+  Hidden on narrow screens, when printing, and reduced to a still frame
+  for visitors who prefer reduced motion (see _sass/_train.scss).
+{% endcomment %}
+<aside class="train-rail">
+  <h2 class="screen-reader-text">Pinned GitHub projects</h2>
+  <div class="train-track">
+    {% include train-cars.html copy="1" %}
+    {% include train-cars.html copy="2" %}
+  </div>
+</aside>

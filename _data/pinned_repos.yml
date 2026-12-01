@@ -1,0 +1,46 @@
+# Train cars for the side animation (_includes/train.html).
+# Order = order of the cars behind the locomotive (bottom of the page first).
+# `label` : work title shown on the car (handwritten font), <= 12 characters
+# `tag`   : one or two short lines saying what the project is about
+# `desc`  : GitHub description, used for the hover tooltip (may be empty)
+# Car colours live in _sass/_train.scss (--train-body & friends).
+- label: "PromSketch"
+  repo: "ProjectASAP/promsketch"
+  url: "https://github.com/ProjectASAP/promsketch"
+  tag:
+    - "efficient"
+    - "time-series"
+    - "analysis"
+  desc: "PromSketch: Approximation-First Timeseries Query at Scale"
+
+- label: "NetMigrate"
+  repo: "Froot-NetSys/NetMigrate"
+  url: "https://github.com/Froot-NetSys/NetMigrate"
+  tag:
+    - "scalable storage"
+  desc: "In-Memory Key-Value Store Live Migration with NetMigrate"
+
+- label: "zk-Analytics"
+  repo: "Froot-NetSys/zk-Analytics"
+  url: "https://github.com/Froot-NetSys/zk-Analytics"
+  tag:
+    - "trustworthy"
+    - "telemetry"
+  desc: ""
+
+- label: "ASAPPlanner"
+  repo: "ProjectASAP/ASAPPlanner"
+  url: "https://github.com/ProjectASAP/ASAPPlanner"
+  tag:
+    - "summary-aware"
+    - "query"
+    - "optimization"
+  desc: ""
+
+- label: "Arya"
+  repo: "Froot-NetSys/Arya"
+  url: "https://github.com/Froot-NetSys/Arya"
+  tag:
+    - "efficient"
+    - "graph analysis"
+  desc: "Arya: Arbitrary Graph Pattern Mining with Decomposition-based Sampling"
